@@ -1,0 +1,116 @@
+/* ============================================================
+   App.css
+   A small amount of styling on top of Bootstrap 5.
+   Bootstrap does most of the work; this file sets the colours.
+   ============================================================ */
+
+:root {
+  --campus-navy: #16324f;
+  --campus-navy-dark: #0f2338;
+  --campus-ink: #1f2933;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: var(--campus-ink);
+}
+
+/* --- Navbar --- */
+.app-navbar {
+  background-color: var(--campus-navy);
+}
+
+.app-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.app-navbar .nav-link:hover {
+  color: #fff;
+}
+
+/* --- Home page hero --- */
+.hero {
+  background: linear-gradient(135deg, var(--campus-navy) 0%, var(--campus-navy-dark) 100%);
+  color: #fff;
+}
+
+/* --- Cards --- */
+.card {
+  border: 1px solid #e3e8ee;
+  border-radius: 8px;
+}
+
+.stat-card .stat-value {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.stat-card .stat-label {
+  font-size: 0.85rem;
+  color: #6b7785;
+}
+
+/* --- Sidebar --- */
+.sidebar .list-group-item.active {
+  background-color: var(--campus-navy);
+  border-color: var(--campus-navy);
+}
+
+/* --- Buttons and links --- */
+.btn-primary {
+  background-color: var(--campus-navy);
+  border-color: var(--campus-navy);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--campus-navy-dark);
+  border-color: var(--campus-navy-dark);
+}
+
+.btn-outline-primary {
+  color: var(--campus-navy);
+  border-color: var(--campus-navy);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--campus-navy);
+  border-color: var(--campus-navy);
+}
+
+a {
+  color: var(--campus-navy);
+}
+
+/* --- Tables --- */
+.table thead th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #6b7785;
+  border-bottom: 1px solid #e3e8ee;
+}
+
+/* --- Login page demo credentials box --- */
+.demo-box {
+  background-color: #f4f6f8;
+  border: 1px dashed #c9d2dc;
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-size: 0.85rem;
+  color: #5a6875;
+}
+
+/* --- Footer --- */
+.app-footer {
+  background-color: var(--campus-navy);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+/* --- Keyboard focus stays visible --- */
+:focus-visible {
+  outline: 2px solid var(--campus-navy);
+  outline-offset: 2px;
+}
